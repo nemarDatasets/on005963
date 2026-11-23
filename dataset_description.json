@@ -15,5 +15,8 @@
   "Version": "1.0.1",
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s42003-025-08412-1"
+  ],
+  "EthicsApprovals": [
+    "The protocol was approved by the University of Campinas Ethics Committee, where the experiment was carried out."
   ]
 }
