@@ -2,12 +2,14 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FRESH Motor Dataset",
-  "description": "The FRESH Motor Dataset is a functional near-infrared spectroscopy (fNIRS) dataset organized in BIDS format. It is associated with a motor task paradigm. The README gives little detail, and the record is a NEMAR-hosted version of the OpenNeuro deposit ds005963.",
-  "methods_description": "fNIRS data were collected during motor tasks using a continuous-wave fNIRS system with standard acquisition protocols. Participants performed motor control tasks while hemodynamic responses were recorded from the motor cortex region. Data were acquired in SNIRF format and organized according to BIDS conventions for fNIRS datasets. The dataset includes raw optical density measurements and derived hemoglobin concentration changes.",
+  "description": "The FRESH Motor Dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor task at the University of Campinas. It was collected as part of the FRESH initiative on fNIRS reproducibility, in which multiple research teams analyzed the same data. The dataset is organized in BIDS format.",
+  "methods_description": "Functional near-infrared spectroscopy (fNIRS) data were recorded during a motor task at the University of Campinas. The protocol was approved by the University of Campinas Ethics Committee, where the experiment was carried out. Data are stored in SNIRF format and organized according to BIDS version 1.8.0. The dataset was collected as part of the FRESH initiative on fNIRS reproducibility. Further acquisition details (instrumentation, optode placement, task design) are not provided in the dataset's README or BIDS metadata.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
-    "Rickson C. Mesquita": {}
+    "Rickson C. Mesquita": {
+      "orcid": "0000-0003-1945-6713"
+    }
   },
   "keywords": [
     {
@@ -20,7 +22,10 @@
       "term": "motor task"
     },
     {
-      "term": "BIDS"
+      "term": "reproducibility"
+    },
+    {
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -43,6 +48,11 @@
       "identifier": "https://nemar.org/dataset/on005963",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s42003-025-08412-1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -59,8 +69,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "ad0dc0002cca6f80d27f95e127b8012ece6600082b98d1098d4b3f6151610134"
+  "source_hash": "42a848a63637b05ab00e7fc39eabd41a8c7a29a9adba1bcf6269ef991f20c071"
 }
